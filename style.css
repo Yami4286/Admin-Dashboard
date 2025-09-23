@@ -10,6 +10,7 @@ html,body{
     height: 100vh;
     display: grid;
     grid-template-columns: 1fr 4fr;
+    text-align: center;
 }
 
 .sidebar{
@@ -30,12 +31,12 @@ html,body{
 .side{
     padding-left: 20px;
     display: grid;
-    grid-template-columns: 1fr 2fr;
+    grid-template-columns: 1fr minmax(30px,2fr);
 }
 .col{
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 40px;
 }
 
 .icons{
@@ -43,8 +44,205 @@ html,body{
     display: flex;
     align-items: center;
     gap: 20px;
+    height: 40px;
 }
 
 .icons .img{
     height: 30px;
+}
+
+.icon{
+    display:flex;
+    flex-direction:column;
+    gap: 20px;
+}
+
+.icon2{
+    margin-top: 10px;
+       display:flex;
+    flex-direction:column;
+    gap: 20px;
+}
+
+.header{
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+
+
+.main{
+    display: grid;
+    grid-template-rows: 1fr 4fr;
+}
+
+input{
+    width: clamp(260px,40vw,1100px);
+    border-radius:12px;
+    border: transparent;
+    background-color: rgba(128, 128, 128, 0.2);
+    height: clamp(14px,5vh,20px);
+}
+
+.search{
+    align-items: center;
+    grid-template-columns: 1fr 4fr;
+    display: flex;
+    display: grid;
+}
+
+.fir .img{
+    height: 25px;
+}
+
+.fir{
+    gap: 15px;
+    padding-left: 50px;
+    display: flex;
+}
+
+.ring{
+    justify-self: self-end;
+    padding: clamp((0,20px),60vw,(0,200px));
+    display: flex;
+    align-content: center;
+}
+
+.ring .img{
+    margin-right: 1;
+    padding: 25px;
+    height: 25px;
+}
+
+.ring .im{
+    padding: 10px;
+    border-radius: 50%/50%;
+    height: 50px;
+    width: 40px;
+}
+
+.he{
+    margin-left:1em;
+    margin-right: 4rem;
+}
+
+.name .im{
+    height: 100px;
+    border-radius: 50%/50%;
+}
+
+.name .deri{
+        justify-self: flex-start;
+    margin-left: 4.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.deri .cen{
+        margin: 20px;
+}
+
+.cen .div{
+        margin-right: 65px;
+    margin-bottom: 10px;
+    
+}
+
+.sa{
+    font-weight: 700;
+    font-size: x-large;
+}
+
+.side-icons{
+    display: flex;
+        gap:20px;
+  justify-self:self-end;
+    margin-right:4rem;
+}
+
+button{
+ font-family:sans-serif;
+    padding:15px 30px;
+    background-color:skyblue;
+    border-radius:20px;
+    color:white;
+    border:transparent;
+    font-size:medium;
+    font-weight: bolder;
+
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    background-color: rgba(128, 128, 128, 0.2);
+}
+
+.project h5{
+font-size: x-large;
+    justify-self: self-start;
+    margin-left: 1.5rem;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+.cards{
+    margin-left: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 35px 80px;
+}
+
+.card{
+    border-radius: 10px;
+    padding: 15px;
+    height: 250px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    width: 200px;
+    overflow: auto;
+}
+
+p{
+    text-align: start;
+   
+}
+
+.announce{
+    text-align: start;
+    display: flex;
+    flex-direction: column;
+    margin-left: 80px;
+    gap: 20px;
+}
+
+.announce .card{
+    height: 280px;
+}
+
+.ig{
+    display: flex;
+     margin-top: 20px;
+     gap: 20px;
+}
+
+.io{
+   border-radius: 50%/50%;
+    height: 50px;
+}
+
+.iro{
+    margin: 0;
+    
+}
+
+.ir{
+    font-size: small;
+}
+
+.oro{
+    display: flex;
+    flex-direction: column;
+}
+
+.oro h3{
+    margin-top: 0;
 }
